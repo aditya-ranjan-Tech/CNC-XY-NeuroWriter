@@ -79,7 +79,7 @@ Automated Writing / Drawing
 1. Text or a drawing is converted into G-code instructions.
 2. A compatible G-code sender transmits commands to the Arduino Uno through USB.
 3. GRBL processes the commands and generates stepper motor control signals.
-4. Motor drivers control the X and Y axis stepper motors.
+4. DRV8825 control the X and Y axis stepper motors.
 5. The servo mechanism lifts and lowers the pen during writing operations.
 
 ## 📁 Repository Structure
