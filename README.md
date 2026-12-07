@@ -1,7 +1,7 @@
 
 # ✍️ CNC-XY-NeuroWriter
 
-> A CNC-based X-Y writing machine developed using stepper motors, motor drivers and microcontroller-based control.
+> A CNC-based X-Y writing machine developed using stepper motors, motor drivers (DRV8825) and microcontroller-based control.
 
 ![CNC-XY-NeuroWriter Project Banner](images/cnc-banner.jpg)
 
