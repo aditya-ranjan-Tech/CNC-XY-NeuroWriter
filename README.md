@@ -3,7 +3,7 @@
 
 > A CNC-based X-Y writing machine developed using stepper motors, motor drivers and microcontroller-based control.
 
-[![Project Banner](images/cnc-banner.jpg)](https://drive.google.com/file/d/1PbNK8b-s0gFQW0UfoMWikSevnUqjYDH_/view)
+![CNC-XY-NeuroWriter Project Banner](images/cnc-banner.jpg)
 
 ![Platform](https://img.shields.io/badge/Platform-Arduino%20Uno-00979D?logo=arduino&logoColor=white)
 ![Firmware](https://img.shields.io/badge/Firmware-GRBL-blue)
